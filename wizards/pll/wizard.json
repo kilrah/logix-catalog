@@ -48,11 +48,7 @@
       "type": "choice",
       "default": "bypass",
       "choices": [
-        {
-          "value": "bypass",
-          "label": "Pass the input clock through",
-          "help": "The output is the input clock, locked at once. Simple and fast."
-        },
+        {"value": "bypass", "label": "Pass the input clock through"},
         {
           "value": "exact",
           "label": "Make the exact clock",
@@ -72,11 +68,7 @@
       "type": "choice",
       "default": "snippet",
       "choices": [
-        {
-          "value": "snippet",
-          "label": "Simple instantiation",
-          "help": "Lines to paste in the module that has the input clock."
-        },
+        {"value": "snippet", "label": "Simple instantiation"},
         {
           "value": "module",
           "label": "Wrapper module",
